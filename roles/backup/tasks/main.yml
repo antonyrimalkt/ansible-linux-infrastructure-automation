@@ -1,0 +1,12 @@
+---
+- name: Create backup directory
+  file:
+    path: /backup
+    state: directory
+    mode: '0755'
+
+- name: Backup website file
+  copy:
+    src: /var/www/html/index.html
+    dest: /backup/index.html.bak
+    remote_src: yes

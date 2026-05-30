@@ -1,0 +1,14 @@
+---
+- name: Deploy index page
+  copy:
+    dest: /var/www/html/index.html
+    content: |
+      <html>
+      <head>
+          <title>Ansible Project</title>
+      </head>
+      <body>
+          <h1>Ansible Automation Project</h1>
+          <p>Deployed automatically using Ansible</p>
+      </body>
+      </html>

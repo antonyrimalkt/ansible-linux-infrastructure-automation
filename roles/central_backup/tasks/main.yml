@@ -1,0 +1,6 @@
+---
+- name: Fetch website backup from managed nodes
+  fetch:
+    src: /backup/index.html.bak
+    dest: /ansible-project/backups/
+    flat: no

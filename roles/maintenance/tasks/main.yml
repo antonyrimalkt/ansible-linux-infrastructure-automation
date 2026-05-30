@@ -1,0 +1,13 @@
+---
+- name: Create Maintenance Log Directory
+  file: 
+    path: /var/log/maintenance
+    state: directory
+    mode: '0775'
+
+- name: Create Cleanup Cron Job
+  cron:
+    name: "Cleanup old Temporary Files"
+    minute: "0"
+    hour: "2"
+    job: "find /tmp -type f -mtime +7 -delete"

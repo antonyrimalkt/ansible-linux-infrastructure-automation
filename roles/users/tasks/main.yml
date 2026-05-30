@@ -1,0 +1,11 @@
+---
+- name: Create sysadmin group
+  group:
+    name: sysadmin
+    state: present
+
+- name: Create admin1 user
+  user:
+    name: admin1
+    group: sysadmin
+    state: present
