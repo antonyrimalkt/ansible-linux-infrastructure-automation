@@ -1,0 +1,14 @@
+---
+- name: Configure Web Servers
+  hosts: webservers
+  become: yes
+
+  roles:
+    - users
+    - apache
+    - website
+    - firewall
+    - backup
+    - maintenance
+    - central_backup
+    - security
